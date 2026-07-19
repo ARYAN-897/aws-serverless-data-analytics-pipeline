@@ -1,0 +1,5 @@
+title: AWS Serverless Data Analytics Pipeline
+description: End-to-end Serverless Data Analytics Pipeline using Amazon DynamoDB, Amazon S3, AWS Glue, Amazon Athena, Pandas, and Matplotlib.
+theme: jekyll-theme-minimal
+google_analytics:
+show_downloads: false
